@@ -14,3 +14,8 @@ __pycache__/
 dist/
 .wrangler/
 .dev.vars
+
+# Local deployment credentials
+.dev.vars.*
+*.pem
+*.key
