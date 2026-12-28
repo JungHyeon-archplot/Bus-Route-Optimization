@@ -11,9 +11,11 @@ playwright-report/
 *.log
 __pycache__/
 .DS_Store
+dist/
+.wrangler/
+.dev.vars
 
 # Local deployment credentials
-.dev.vars
 .dev.vars.*
 *.pem
 *.key
